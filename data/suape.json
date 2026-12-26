@@ -35,6 +35,8 @@
 { "origem": "Suape", "destino": "Toca", "valor": 39.98, "regiao": "Cabo" },
 { "origem": "Suape", "destino": "Rua 25 da Bela Vista", "valor": 39.98, "regiao": "Cabo" },
 
+{ "origem": "Suape", "destino": "Charnequinha Baixa", "valor": 39.98, "regiao": "Cabo" },
+{ "origem": "Suape", "destino": "Charnequinha Alta", "valor": 39.98, "regiao": "Cabo" },
 { "origem": "Suape", "destino": "Charnequinha (Área da quadra e aredores)", "valor": 39.98, "regiao": "Cabo" },
 { "origem": "Suape", "destino": "Charnequinha (R. 2 após área da quadra)", "valor": 39.98, "regiao": "Cabo" },
 { "origem": "Suape", "destino": "Sapucaia", "valor": 39.98, "regiao": "Cabo" },
@@ -88,9 +90,9 @@
 { "origem": "Suape", "destino": "Fábrica Coca-Cola Solar Suape", "valor": 54.98, "regiao": "Cabo" },
 { "origem": "Suape", "destino": "Massangana", "valor": 59.98, "regiao": "Cabo" },
 
-{ "origem": "Suape", "destino": "Pista Preta (Vila Harminio)", "valor": 51.98, "regiao": "Cabo" },
-{ "origem": "Suape", "destino": "Pista Preta (Alto Macaíba)", "valor": 58.98, "regiao": "Cabo" },
-{ "origem": "Suape", "destino": "Burrama/Lote 7/Quilombola", "valor": 56.98, "regiao": "Cabo" },
+{ "origem": "Suape", "destino": "Pista Preta (Vila Harminio)", "valor": 54.98, "regiao": "Cabo" },
+{ "origem": "Suape", "destino": "Pista Preta (Alto Macaíba)", "valor": 64.98, "regiao": "Cabo" },
+{ "origem": "Suape", "destino": "Burrama/Lote 7/Quilombola", "valor": 59.98, "regiao": "Cabo" },
 
 { "origem": "Suape", "destino": "Engenho Novo Até a STATUS", "valor": 54.98, "regiao": "Cabo" },
 { "origem": "Suape", "destino": "Engenho Novo Até o Posto", "valor": 54.98, "regiao": "Cabo" },
