@@ -13,7 +13,7 @@
 { "origem": "Cohab", "destino": "Torrinha Alta", "valor": 13.99, "regiao": "Cabo" },
   
 { "origem": "Cohab", "destino": "Malaquias Baixo (inclui R. 5,9)", "valor": 11.99, "regiao": "Cabo" },
-{ "origem": "Cohab", "destino": "Malaquias Alto Área da IEADPE", "valor": 12.99, "regiao": "Cabo" },
+{ "origem": "Cohab", "destino": "Malaquias Alto Área da IEADPE", "valor": 11.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Malaquias Alto (R. 4,7,10...)", "valor": 12.99, "regiao": "Cabo" },
   
 { "origem": "Cohab", "destino": "Cohab", "valor": 11.99, "regiao": "Cabo" },
@@ -39,7 +39,7 @@
 { "origem": "Cohab", "destino": "Toca", "valor": 11.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Rua 25 da Bela Vista", "valor": 12.99, "regiao": "Cabo" },
   
-{ "origem": "Cohab", "destino": "Charnequinha Baixa", "valor": 12.99, "regiao": "Cabo" },
+{ "origem": "Cohab", "destino": "Charnequinha Baixa", "valor": 11.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Charnequinha Alta", "valor": 12.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Charnequinha (Área da quadra e aredores)", "valor": 12.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Charnequinha (R. 2 após área da quadra)", "valor": 14.99, "regiao": "Cabo" },
@@ -51,7 +51,7 @@
 { "origem": "Cohab", "destino": "Vila Social", "valor": 11.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Rua do Dique (Vila Social)", "valor": 11.99, "regiao": "Cabo" },
 
-{ "origem": "Cohab", "destino": "Condomínio em frente ao Intense", "valor": 11.99, "regiao": "Cabo" },
+{ "origem": "Cohab", "destino": "Condomínio Start Costa Dourada", "valor": 11.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Motel Intense Prime", "valor": 11.99, "regiao": "Cabo" }, 
 { "origem": "Cohab", "destino": "SAFPE PE-60", "valor": 11.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "ATACADÃO PE-60", "valor": 11.99, "regiao": "Cabo" },
@@ -117,12 +117,13 @@
 { "origem": "Cohab", "destino": "Barbalho em frente a lagoa", "valor": 19.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Empresa Bauminas Estrada de Pirapama", "valor": 11.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Empresa CONEGE Estrada de Pirapama (Antiga uninassau)", "valor": 11.99, "regiao": "Cabo" },
+
 { "origem": "Cohab", "destino": "Granja Pajeú", "valor": 26.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Castelo Recepções", "valor": 31.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "SESI Cabo", "valor": 14.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Vila do SESI", "valor": 14.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Rosa do Vento Chacara SHEKINÁ", "valor": 19.99, "regiao": "Cabo" },
-  
+
 { "origem": "Cohab", "destino": "CONE antes do Armazena", "valor": 16.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Hospital Dom Helder Câmara", "valor": 19.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Armazena Em frente ao Dom Helder", "valor": 19.99, "regiao": "Cabo" },
@@ -134,13 +135,7 @@
 { "origem": "Cohab", "destino": "Ponte dos Carvalhos", "valor": 24.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Ponte dos Carvalhos Vila nova por tras da fortlev", "valor": 27.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Ponte dos Carvalhos Terminal de ônibus Nova Era", "valor": 27.99, "regiao": "Cabo" },
-{ "origem": "Cohab", "destino": "Ponte dos Carvalhos Praça Marcos freire", "valor": 24.99, "regiao": "Cabo" },
-{ "origem": "Cohab", "destino": "Ponte dos Carvalhos Cemitério", "valor": 27.99, "regiao": "Cabo" },
-{ "origem": "Cohab", "destino": "Ponte dos Carvalhos Alto do sol", "valor": 27.99, "regiao": "Cabo" },
-{ "origem": "Cohab", "destino": "Ponte dos Carvalhos Santo Estevão", "valor": 24.99, "regiao": "Cabo" },
-{ "origem": "Cohab", "destino": "Ponte dos Carvalhos Maternidade", "valor": 24.99, "regiao": "Cabo" },
-{ "origem": "Cohab", "destino": "Pontezinha", "valor": 29.99, "regiao": "Cabo" },
-  
+
 { "origem": "Cohab", "destino": "Mercês", "valor": 29.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Mercês Rua do Ferreiro", "valor": 29.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Mercês Poços", "valor": 34.99, "regiao": "Cabo" },
@@ -219,8 +214,8 @@
 { "origem": "Cohab", "destino": "Ipojuca-Nossa Senhora do Ó", "valor": 64.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Ipojuca-Camela", "valor": 84.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Tamandaré", "valor": 179.99, "regiao": "Cabo" },
-{ "origem": "Cohab", "destino": "Sirinhaém", "valor": 99.99, "regiao": "Cabo" },
-{ "origem": "Cohab", "destino": "Barra de Sirinhaém", "valor": 119.99, "regiao": "Cabo" },
+{ "origem": "Cohab", "destino": "Sirinhaém", "valor": 109.99, "regiao": "Cabo" },
+{ "origem": "Cohab", "destino": "Barra de Sirinhaém", "valor": 124.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Rio Formoso", "valor": 139.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "Barreiros", "valor": 189.99, "regiao": "Cabo" },
 { "origem": "Cohab", "destino": "São José da Coroa Grande", "valor": 209.99, "regiao": "Cabo" },
@@ -238,3 +233,9 @@
 { "origem": "Cohab", "destino": "Cajueiro Seco-T.i", "valor": 39.99, "regiao": "Cabo" }
   
 ]
+{ "origem": "Cohab", "destino": "Ponte dos Carvalhos Praça Marcos freire", "valor": 24.99, "regiao": "Cabo" },
+{ "origem": "Cohab", "destino": "Ponte dos Carvalhos Cemitério", "valor": 27.99, "regiao": "Cabo" },
+{ "origem": "Cohab", "destino": "Ponte dos Carvalhos Alto do sol", "valor": 27.99, "regiao": "Cabo" },
+{ "origem": "Cohab", "destino": "Ponte dos Carvalhos Santo Estevão", "valor": 24.99, "regiao": "Cabo" },
+{ "origem": "Cohab", "destino": "Ponte dos Carvalhos Maternidade", "valor": 24.99, "regiao": "Cabo" },
+{ "origem": "Cohab", "destino": "Pontezinha", "valor": 29.99, "regiao": "Cabo" },
