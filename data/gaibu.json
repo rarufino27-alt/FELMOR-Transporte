@@ -35,6 +35,8 @@
 { "origem": "Gaibú", "destino": "Toca", "valor": 34.98, "regiao": "Cabo" },
 { "origem": "Gaibú", "destino": "Rua 25 da Bela Vista", "valor": 34.98, "regiao": "Cabo" },
 
+{ "origem": "Gaibú", "destino": "Charnequinha Baixa", "valor": 34.98, "regiao": "Cabo" },
+{ "origem": "Gaibú", "destino": "Charnequinha Alta", "valor": 37.98, "regiao": "Cabo" },  
 { "origem": "Gaibú", "destino": "Charnequinha (Área da quadra e aredores)", "valor": 34.98, "regiao": "Cabo" },
 { "origem": "Gaibú", "destino": "Charnequinha (R. 2 após área da quadra)", "valor": 37.98, "regiao": "Cabo" },
 { "origem": "Gaibú", "destino": "Sapucaia", "valor": 35.98, "regiao": "Cabo" },
