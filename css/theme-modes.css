@@ -2,17 +2,17 @@
 /* FELMOR — tema escuro opcional; o tema claro continua sendo o padrão */
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --navy: #E8EDF5;
-  --navy-deep: #080D16;
-  --navy-light: #18263A;
-  --blue: #75B9F2;
+  --navy: #F4F7FC;
+  --navy-deep: #020B1D;
+  --navy-light: #0A2857;
+  --blue: #3D91FF;
   --blue-soft: #172A3E;
-  --gold: #D7B65D;
+  --gold: #F5B900;
   --gold-dark: #A98232;
   --gold-soft: #2D2719;
-  --silver: #AEBBCB;
-  --bg: #0B111B;
-  --white: #131D2A;
+  --silver: #DCE4F0;
+  --bg: #030D20;
+  --white: #091A36;
   --text: #E7EDF5;
   --muted: #A5B2C2;
   --line: #2A394B;

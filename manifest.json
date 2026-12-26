@@ -1,13 +1,13 @@
 {
-  "name": "RF Motorista",
-  "short_name": "Grupo RF",
+  "name": "FELMOR | Mobilidade Particular",
+  "short_name": "FELMOR",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#020617",
-  "theme_color": "#22c55e",
+  "background_color": "#061326",
+  "theme_color": "#0A1B32",
   "orientation": "portrait",
-  "description": "Aplicativo de Mobilidade para Motoristas",
+  "description": "FELMOR — mobilidade particular com conforto, segurança e praticidade.",
   "id": "rf.motorista.app",
   "icons": [
     {

@@ -1,4 +1,4 @@
-const CACHE_NAME = "rf-driver-v1";
+const CACHE_NAME = "felmor-official-premium-brand-v3";
 
 const FILES_TO_CACHE = [
   "/",
@@ -12,7 +12,16 @@ const FILES_TO_CACHE = [
   "/core/global.js",
   "/core/datamanager.js",
   "/js/calculo.js",
-  "/manifest.json"
+  "/manifest.json",
+  "/icons/felmor-splash-noite.jpg",
+  "/icons/felmor-splash-dia.jpg",
+  "/icons/felmor-logo-oficial-lockup.jpg",
+  "/icons/felmor-identidade-oficial.jpg",
+  "/js/theme-toggle.js",
+  "/css/theme-modes.css",
+  "/css/animations.css",
+  "/icons/splash-noite.jpg",
+  "/icons/splash-dia.jpg"
 ];
 
 self.addEventListener("install", event => {

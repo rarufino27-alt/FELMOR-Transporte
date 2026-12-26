@@ -1,35 +1,18 @@
-
-/* FELMOR — alternância de tema */
+/* FELMOR — tema automático pelo horário local
+   Claro: 05:30 até antes de 17:30 | Escuro: 17:30 até antes de 05:30
+*/
 (() => {
   const root = document.documentElement;
-  const button = document.getElementById("themeToggle");
   const meta = document.getElementById("themeColorMeta");
-  if (!button) return;
-
-  const getSavedTheme = () => {
-    try { return localStorage.getItem("felmor-theme"); }
-    catch (_) { return null; }
+  const apply = () => {
+    const now = new Date();
+    const minutes = now.getHours()*60 + now.getMinutes();
+    const isDay = minutes >= 330 && minutes < 1050;
+    root.setAttribute("data-theme", isDay ? "light" : "dark");
+    if (meta) meta.setAttribute("content", isDay ? "#F3F6FA" : "#0B111B");
   };
-
-  const applyTheme = (theme) => {
-    const isDark = theme === "dark";
-    root.setAttribute("data-theme", isDark ? "dark" : "light");
-    button.setAttribute("aria-pressed", String(isDark));
-    button.setAttribute("aria-label", isDark ? "Ativar modo claro" : "Ativar modo escuro");
-    button.title = isDark ? "Alternar para modo claro" : "Alternar para modo escuro";
-    button.innerHTML = isDark
-      ? '<i class="fa-solid fa-sun" aria-hidden="true"></i><span class="theme-toggle-label">Modo claro</span>'
-      : '<i class="fa-solid fa-moon" aria-hidden="true"></i><span class="theme-toggle-label">Modo escuro</span>';
-    if (meta) meta.setAttribute("content", isDark ? "#0B111B" : "#F3F6FA");
-  };
-
-  // FELMOR inicia sempre em modo claro, salvo preferência explícita anterior.
-  const saved = getSavedTheme();
-  applyTheme(saved === "dark" ? "dark" : "light");
-
-  button.addEventListener("click", () => {
-    const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-    applyTheme(next);
-    try { localStorage.setItem("felmor-theme", next); } catch (_) {}
-  });
+  apply();
+  window.setInterval(apply,30000);
+  document.addEventListener("visibilitychange",()=>{if(!document.hidden)apply();});
+  window.addEventListener("focus",apply);
 })();
